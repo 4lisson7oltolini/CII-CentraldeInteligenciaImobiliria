@@ -134,6 +134,22 @@ O deploy será conectado ao GitHub, facilitando atualizações e publicação de
 
 Os planos e limites dos serviços serão avaliados antes da publicação definitiva.
 
+### Executar a estrutura inicial localmente
+
+1. Copie o arquivo de ambiente:
+   ```text
+   cp .env.example .env
+   ```
+2. Inicie os serviços:
+   ```text
+   docker compose up --build
+   ```
+3. Acesse:
+   - Frontend: `http://localhost:3000`
+   - API: `http://localhost:8000`
+   - Documentação da API: `http://localhost:8000/docs`
+   - Health check: `http://localhost:8000/health`
+
 ## 8. Organização da equipe
 
 Para manter o projeto organizado:

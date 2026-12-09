@@ -1,0 +1,31 @@
+# Dependencies
+node_modules/
+.next/
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# Tests and coverage
+.coverage
+htmlcov/
+coverage/
+playwright-report/
+test-results/
+
+# Docker
+docker-compose.override.yml
+
+# Editors and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
